@@ -8,15 +8,15 @@
       "chipFamily": "ESP32-C6",
       "ota": {
         "path": "argoclima-ir-esp32c6.ota.bin",
-        "md5": "bf069facadf2b21e22347825167317eb",
-        "sha256": "22ef6867d0eece7db36956ac50a699f3a824f463600799b56d918adb61391f95"
+        "md5": "32fc24a8a74521ee6b0b083ec386fb13",
+        "sha256": "9311ae62abf260c8984f447bb6804b62a609be394585c96ed92d96a0a86b5763"
       },
       "parts": [
         {
           "path": "argoclima-ir-esp32c6.factory.bin",
           "offset": 0,
-          "md5": "4322eb0dbdd9ace0343c7b9221177414",
-          "sha256": "9c9528d1cacc3b809a68e928a15426cbd3c5af10558f2b5a1317d637736cc17c"
+          "md5": "fa1bc8c6ef8e5888cbd495d60352b8d6",
+          "sha256": "b1550a394dab1c96fa6c35ef23aed88bc9b9687546ae4ab669aa972895c68ac7"
         }
       ]
     },
@@ -24,15 +24,15 @@
       "chipFamily": "ESP32-S3",
       "ota": {
         "path": "argoclima-ir-esp32s3.ota.bin",
-        "md5": "294b1bb1fff97a0f6870e71ded5e115e",
-        "sha256": "091785a2edcd1905a080672ceae0abbf54554ce9baec1c86444a86388a0b3390"
+        "md5": "59cfcaf29a8ac8bbad98e2ba8b2ab284",
+        "sha256": "a75e27f08644f960f40923d9783b5d17a9b8c1a356399db5f35f59770803047a"
       },
       "parts": [
         {
           "path": "argoclima-ir-esp32s3.factory.bin",
           "offset": 0,
-          "md5": "233436035846df507581453278f26ac2",
-          "sha256": "0ea2805b47eab0737fe1bb4f2bc8fe2ce5c1a28ced6b047d76b19f1b958bf838"
+          "md5": "af8e446fca0a585bd64f9cff5e2683c9",
+          "sha256": "8fc1c74cad2cfb49c1b84f8d6ba490cbd34a633335ded750f236bc4ec44640d4"
         }
       ]
     }

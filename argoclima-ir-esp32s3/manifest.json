@@ -2,15 +2,15 @@
   "chipFamily": "ESP32-S3",
   "ota": {
     "path": "argoclima-ir-esp32s3.ota.bin",
-    "md5": "294b1bb1fff97a0f6870e71ded5e115e",
-    "sha256": "091785a2edcd1905a080672ceae0abbf54554ce9baec1c86444a86388a0b3390"
+    "md5": "59cfcaf29a8ac8bbad98e2ba8b2ab284",
+    "sha256": "a75e27f08644f960f40923d9783b5d17a9b8c1a356399db5f35f59770803047a"
   },
   "parts": [
     {
       "path": "argoclima-ir-esp32s3.factory.bin",
       "offset": 0,
-      "md5": "233436035846df507581453278f26ac2",
-      "sha256": "0ea2805b47eab0737fe1bb4f2bc8fe2ce5c1a28ced6b047d76b19f1b958bf838"
+      "md5": "af8e446fca0a585bd64f9cff5e2683c9",
+      "sha256": "8fc1c74cad2cfb49c1b84f8d6ba490cbd34a633335ded750f236bc4ec44640d4"
     }
   ]
 }
