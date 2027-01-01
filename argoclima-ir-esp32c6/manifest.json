@@ -2,15 +2,15 @@
   "chipFamily": "ESP32-C6",
   "ota": {
     "path": "argoclima-ir-esp32c6.ota.bin",
-    "md5": "32fc24a8a74521ee6b0b083ec386fb13",
-    "sha256": "9311ae62abf260c8984f447bb6804b62a609be394585c96ed92d96a0a86b5763"
+    "md5": "a345e1eeea8619b263cf3929ad2755c1",
+    "sha256": "57fea0e8fd63b275e3b9ffdec8bf15d5a6d9ce446ee6e40e91e1aee4fbb816b3"
   },
   "parts": [
     {
       "path": "argoclima-ir-esp32c6.factory.bin",
       "offset": 0,
-      "md5": "fa1bc8c6ef8e5888cbd495d60352b8d6",
-      "sha256": "b1550a394dab1c96fa6c35ef23aed88bc9b9687546ae4ab669aa972895c68ac7"
+      "md5": "bc49e4a463d4d9d8277345e5b56939d7",
+      "sha256": "f670304aa6f935b9f15d8c32ae7946f8825f7b4b9f061f0251089fa030bd9f59"
     }
   ]
 }
