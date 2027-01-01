@@ -53,6 +53,10 @@ uint8_t ArgoUlisseClimate::calc_checksum_(const ArgoProtocolWREM3 *data, size_t 
 }
 
 void ArgoUlisseClimate::transmit_state() {
+  // Template switches restore at a higher setup priority, so their actions can call in before
+  // setup() has set fan_mode and target_temperature. Skip the frame until the state is restored.
+  if (!this->is_ready())
+    return;
   ESP_LOGD(TAG, "Transmitting state..");
   this->last_transmit_time_ = millis();
   ArgoProtocolWREM3 ac_packet;
